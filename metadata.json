@@ -1,0 +1,6 @@
+{
+  "name": "Monitor de Licitações",
+  "description": "Painel de acompanhamento de processos administrativos e licitações integrado ao Supabase, com linha do tempo interativa e métricas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
